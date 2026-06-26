@@ -8,8 +8,8 @@ from docx.oxml.ns import qn
 from io import BytesIO
 
 # --- 1. CONFIGURATION ---
-st.set_page_config(page_title="English Lesson Planner", layout="wide")
-st.title("🎓 SMART LESSON PLANNER (ENGLISH EDITION)")
+st.set_page_config(page_title="General Lesson Planner", layout="wide")
+st.title("🎓 SMART LESSON PLANNING GENERATOR")
 
 # --- MAIN PAGE CONFIGURATION & USER API KEY BAR (AT THE VERY TOP) ---
 user_api_key = st.text_input(
@@ -264,9 +264,9 @@ st.markdown("---")
 st.markdown(
     """
     <div style='text-align: center; color: grey; font-size: 0.8em;'>
-        <p><b>Smart English Lesson Plan AI-Generator v1.0</b></p>
-        <p>Developed & Conceptualized by: <b>[Hajah Nurul Haziqah @ Hjh Hartini Hj Nordin]</b></p>
-        <p>© 2026 BSc(Honors) in Computer Science, University of Strathclyde</p>
+        <p><b>Smart Lesson Plan AI-Generator v1.0</b></p>
+        <p>Developed by: <b>Hajah Nurul Haziqah Hj Nordin</b></p>
+        <p>© 2026 BScM (Honors) in Computer Science, University of Strathclyde</p>
     </div>
     """,
     unsafe_allow_html=True
