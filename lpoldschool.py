@@ -255,7 +255,7 @@ if 'eng_lp_out' in st.session_state:
     st.download_button(
         label="📥 DOWNLOAD OFFICIAL WORD VERSION (.DOCX)", 
         data=doc_file, 
-        file_name=f"LP_ENG_{u_topic.upper().replace(' ', '_')}.docx",
+        file_name=f"LessonPlan_{u_topic.upper().replace(' ', '_')}.docx",
         mime="application/vnd.openxmlformats-officedocument.wordprocessingml.document"
     )
 
